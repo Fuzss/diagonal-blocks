@@ -1,7 +1,7 @@
 package fuzs.diagonalblocks.common.impl.world.phys.shapes;
 
-import fuzs.puzzleslib.common.api.util.v1.ShapesHelper;
 import net.minecraft.world.phys.Vec3;
+import net.minecraft.world.phys.shapes.Shapes;
 import net.minecraft.world.phys.shapes.VoxelShape;
 
 import java.util.stream.Stream;
@@ -33,7 +33,14 @@ public class VoxelUtils {
     }
 
     public static VoxelShape box(Vec3[] outline) {
-        return ShapesHelper.box(outline[0].x, outline[0].y, outline[0].z, outline[1].x, outline[1].y, outline[1].z);
+        Vec3 start = outline[0];
+        Vec3 end = outline[1];
+        return Shapes.box(Math.min(start.x, end.x),
+                Math.min(start.y, end.y),
+                Math.min(start.z, end.z),
+                Math.max(start.x, end.x),
+                Math.max(start.y, end.y),
+                Math.max(start.z, end.z));
     }
 
     public static Vec3[] createVectorArray(Float... values) {
