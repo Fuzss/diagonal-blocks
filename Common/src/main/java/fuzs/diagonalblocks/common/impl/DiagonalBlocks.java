@@ -5,7 +5,6 @@ import fuzs.diagonalblocks.common.api.v2.block.type.DiagonalBlockTypes;
 import fuzs.diagonalblocks.common.impl.config.CommonConfig;
 import fuzs.diagonalblocks.common.impl.config.ServerConfig;
 import fuzs.diagonalblocks.common.impl.handler.DiagonalBlockHandler;
-import fuzs.diagonalblocks.common.impl.init.ModRegistry;
 import fuzs.puzzleslib.common.api.config.v3.ConfigHolder;
 import fuzs.puzzleslib.common.api.core.v1.ModConstructor;
 import fuzs.puzzleslib.common.api.core.v1.ModLoaderEnvironment;
@@ -27,7 +26,6 @@ public class DiagonalBlocks implements ModConstructor {
 
     @Override
     public void onConstructMod() {
-        ModRegistry.bootstrap();
         if (ModLoaderEnvironment.INSTANCE.isDevelopmentEnvironment(MOD_ID)) {
             DiagonalBlockType.register(DiagonalBlockTypes.FENCE);
             DiagonalBlockType.register(DiagonalBlockTypes.WINDOW);

@@ -14,7 +14,6 @@ import net.minecraft.core.RegistryAccess;
 import net.minecraft.core.registries.BuiltInRegistries;
 import net.minecraft.resources.Identifier;
 import net.minecraft.resources.ResourceKey;
-import net.minecraft.server.ReloadableServerResources;
 import net.minecraft.world.InteractionHand;
 import net.minecraft.world.InteractionResult;
 import net.minecraft.world.entity.player.Player;
@@ -81,7 +80,7 @@ public class DiagonalBlockHandler {
         return EventResultHolder.pass();
     }
 
-    public static void onServerResourcesLoad(ReloadableServerResources serverResources, RegistryAccess registries) {
+    public static void onServerResourcesLoad(RegistryAccess registries) {
         onTagsUpdated(registries);
     }
 

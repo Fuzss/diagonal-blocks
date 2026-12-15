@@ -2,7 +2,7 @@ package fuzs.diagonalblocks.common.impl.data.tags;
 
 import fuzs.diagonalblocks.common.api.v2.block.type.DiagonalBlockType;
 import fuzs.diagonalblocks.common.api.v2.block.type.DiagonalBlockTypes;
-import fuzs.diagonalblocks.common.impl.init.ModRegistry;
+import fuzs.diagonalblocks.common.impl.init.ModTags;
 import fuzs.puzzleslib.common.api.data.v3.core.DataProviderContext;
 import fuzs.puzzleslib.common.api.data.v3.tags.AbstractTagAppender;
 import fuzs.puzzleslib.common.api.data.v3.tags.AbstractTagsProvider;
@@ -212,7 +212,7 @@ public class ModBlockTagsProvider extends AbstractTagsProvider<Block> {
 
     @Override
     public void addTags(HolderLookup.Provider provider) {
-        this.tag(ModRegistry.NEVER_BLOCKS_DIAGONAL_CONNECTIONS_BLOCK_TAG).add(BlockItemIds.SNOW.block());
+        this.tag(ModTags.Blocks.NEVER_BLOCKS_DIAGONAL_CONNECTIONS_BLOCK_TAG).add(BlockItemIds.SNOW.block());
         for (DiagonalBlockType diagonalBlockType : DiagonalBlockType.TYPES) {
             AbstractTagAppender<Block> tagAppender = this.tag(diagonalBlockType.getBlacklistTagKey());
             TAG_BLACKLISTED_TYPES.getOrDefault(diagonalBlockType, Collections.emptyList())

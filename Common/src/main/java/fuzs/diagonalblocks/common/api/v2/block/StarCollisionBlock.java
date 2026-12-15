@@ -3,7 +3,7 @@ package fuzs.diagonalblocks.common.api.v2.block;
 import com.google.common.collect.Maps;
 import fuzs.diagonalblocks.common.api.v2.block.type.DiagonalBlockTypeImpl;
 import fuzs.diagonalblocks.common.api.v2.util.EightWayDirection;
-import fuzs.diagonalblocks.common.impl.init.ModRegistry;
+import fuzs.diagonalblocks.common.impl.init.ModTags;
 import it.unimi.dsi.fastutil.ints.Int2ObjectMap;
 import it.unimi.dsi.fastutil.ints.Int2ObjectOpenHashMap;
 import it.unimi.dsi.fastutil.objects.Object2ObjectMap;
@@ -110,7 +110,7 @@ public interface StarCollisionBlock extends DiagonalBlock, StarShapeProvider {
                                 eightWayDirection.rotateCounterClockWise(2));
                 BlockPos neighborBlockPos = blockPos.relative(neighbor.toDirection());
                 BlockState neighborBlockState = levelReader.getBlockState(neighborBlockPos);
-                if (!neighborBlockState.is(ModRegistry.NEVER_BLOCKS_DIAGONAL_CONNECTIONS_BLOCK_TAG)) {
+                if (!neighborBlockState.is(ModTags.Blocks.NEVER_BLOCKS_DIAGONAL_CONNECTIONS_BLOCK_TAG)) {
                     VoxelShape voxelShape = neighborBlockState.getCollisionShape(levelReader, neighborBlockPos);
                     if (Shapes.joinIsNotEmpty(cornerShape, voxelShape, BooleanOp.AND)) {
                         return false;
