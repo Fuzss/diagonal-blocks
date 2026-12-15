@@ -1,0 +1,13 @@
+{
+  "diagonalblocks.configuration.diagonal_blocks_by_default": "Diagonal Blocks By Default",
+  "diagonalblocks.configuration.diagonal_blocks_by_default.button": "Edit",
+  "diagonalblocks.configuration.diagonal_blocks_by_default.tooltip": "§eWhen placing blocks use the diagonal variants instead of the non-diagonal blocks.§r\n§6Default Value: true§r\n§eRequires Restart: Game§r",
+  "diagonalblocks.configuration.section.diagonalblocks.common.toml": "%s Common Settings",
+  "diagonalblocks.configuration.section.diagonalblocks.common.toml.title": "%s Common Configuration",
+  "diagonalblocks.configuration.section.diagonalblocks.server.toml": "%s Server Settings",
+  "diagonalblocks.configuration.section.diagonalblocks.server.toml.title": "%s Server Configuration",
+  "diagonalblocks.configuration.swap_blocks_by_interacting": "Swap Blocks By Interacting",
+  "diagonalblocks.configuration.swap_blocks_by_interacting.button": "Edit",
+  "diagonalblocks.configuration.swap_blocks_by_interacting.tooltip": "§eSwap between diagonal and non-diagonal block types via sneak+right-clicking with an empty hand.§r\n§6Default Value: true§r",
+  "diagonalblocks.configuration.title": "%s Configuration"
+}
